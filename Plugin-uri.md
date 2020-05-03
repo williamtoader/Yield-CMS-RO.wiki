@@ -22,7 +22,8 @@ Se va adăuga după ultimul `require` din `ncld_plugin_manager/auto_api.php` urm
 ---
 ⚠Important! Toate comenzile au un timeout implicit de 2 secunde după care procesul va fi terminat, pentru a nu supraîncărca serverul.  
 
-##### Odată autentificat prin cookie, utilizatorul CMS-ului va avea acces la plugin-uri. Pentru apel se vor lua în calcul următoarii parametrii la un request HTTP de tip POST către `ncld_plugin_manager/auto_api.php`: obligatoriu `type`, `plugin`, `action`, opțional `data`.
+Odată autentificat prin cookie, utilizatorul CMS-ului va avea acces la plugin-uri. Pentru apel se vor lua în calcul următoarii parametrii la un request HTTP de tip POST către `ncld_plugin_manager/auto_api.php`: obligatoriu `type`, `plugin`, `action`, opțional `data`.
+
 ---
 **Cazul 1**
 'type' are valoarea `basic`  
@@ -62,4 +63,5 @@ FILE_PUT
 aici va fi conținutul parametrului data
 ```
 Datele pe care programul le va afișa în **stdout** vor fi trimise ca răspuns pentru requestul HTTP.
+
 ---
