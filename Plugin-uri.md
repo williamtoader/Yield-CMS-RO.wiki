@@ -13,14 +13,16 @@ Locația fișierelor: `ncld_plugin_manager/plugins/folder_plugin`
 ```
 
 ## Auto API
-⚠Important! Toate comenzile au un timeout implicit de 2 secunde după care procesul va fi terminat, pentru a nu supraîncărca serverul.
+
 ### Adăugarea pluginurilor la API
 Se va adăuga după ultimul `require` din `ncld_plugin_manager/auto_api.php` următoarea linie de cod:
 `loadPluginFrom("plugins/folder_plugin");`
 
-### Utilizarea API-ului
-Odată autentificat prin cookie, utilizatorul CMS-ului va avea acces la pluginuri.
-Pentru apel se vor lua în calcul următoarii parametrii la un request HTTP de tip POST către `ncld_plugin_manager/auto_api.php`: obligatoriu `type`, `plugin`, `action`, opțional `data`
+### Utilizarea API-ului  
+---
+⚠Important! Toate comenzile au un timeout implicit de 2 secunde după care procesul va fi terminat, pentru a nu supraîncărca serverul.  
+
+##### Odată autentificat prin cookie, utilizatorul CMS-ului va avea acces la plugin-uri. Pentru apel se vor lua în calcul următoarii parametrii la un request HTTP de tip POST către `ncld_plugin_manager/auto_api.php`: obligatoriu `type`, `plugin`, `action`, opțional `data`.
 ---
 **Cazul 1**
 'type' are valoarea `basic`  
