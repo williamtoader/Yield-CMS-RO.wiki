@@ -26,7 +26,7 @@ Odată autentificat prin cookie, utilizatorul CMS-ului va avea acces la plugin-u
 
 ---
 **Cazul 1**  
-'type' are valoarea `basic`  
+`type` are valoarea `basic`  
 Comanda specificată va primi următoarele date prin **stdin**:  
 ```
 BASIC
@@ -35,7 +35,7 @@ Datele pe care programul le va afișa în **stdout** vor fi trimise ca răspuns 
 
 ---
 **Cazul 2**  
-'type' are valoarea `basic` și are parametrul opțional `data` setat   
+`type` are valoarea `basic` și are parametrul opțional `data` setat   
 Comanda specificată va primi următoarele date prin **stdin**:  
 ```
 BASIC_PUT
@@ -45,7 +45,7 @@ Datele pe care programul le va afișa în **stdout** vor fi trimise ca răspuns 
 
 ---
 **Cazul 3**  
-'type' are valoarea `file_upload` + parametru de tip fișier `file`  
+`type` are valoarea `file_upload` + parametru de tip fișier `file`  
 Comanda specificată va primi următoarele date prin **stdin**:  
 ```
 FILE
@@ -55,7 +55,7 @@ Datele pe care programul le va afișa în **stdout** vor fi trimise ca răspuns 
 
 ---
 **Cazul 4**  
-'type' are valoarea `file_upload` și are parametrul opțional `data` setat + parametru de tip fișier `file`  
+`type` are valoarea `file_upload` și are parametrul opțional `data` setat + parametru de tip fișier `file`  
 Comanda specificată va primi următoarele date prin **stdin**:  
 ```
 FILE_PUT
